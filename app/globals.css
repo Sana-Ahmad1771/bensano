@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+/* THEME OVERRIDES (Tailwind v4) */
+
+:root {
+  /* Fonts */
+  --font-primary: "Poppins", "Inter", Arial, sans-serif;
+  --font-secondary: "Syne", sans-serif;
+  --font-arial: Arial, sans-serif;
+  --font-sans: "Open Sans", "Inter", Arial, sans-serif;
+
+  /* Colors */
+  --primary: #a8366f;
+  --secondary: #f6ebf1;
+  --secondary-primary: #fdf9fb;
+  --secondary-secondary: #f7f9fc;
+  --grey: #6c757d;
+  --light-black: #222823;
+  --nav-color: #1f1f1f;
+  --bordergray: #9d9996;
+  --red-color: #a8366f;
+  --black: #000;
+  --white: #fff;
+
+  /* Background */
+  --background: #ffffff;
+}
+
+@theme {
+  /* BENSANO COLORS */
+  --color-primary: #a8366f;
+  --color-secondary: #f6ebf1;
+  --color-secondary-primary: #fdf9fb;
+  --color-secondary-secondary: #f7f9fc;
+  --color-grey: #6c757d;
+  --color-light-black: #222823;
+  --color-nav-color: #1f1f1f;
+  --color-bordergray: #9d9996;
+  --color-red-color: #a8366f;
+  --color-black: #000;
+  --color-white: #fff;
+  --color-gray-1: #bfbfbf;
+  --color-gray-2: #d9d9d9;
+  --color-gray-3: #e5e5e5;
+  --color-gray-4: #eeeeee;
+  --color-gray-5: #f5f5f5;
+  --color-whiteborder: #E9ECEF;
+
+  /* Fonts */
+  --font-sans: "Open Sans", "Inter", Arial, sans-serif; /* added Open Sans */
+  --font-secondary: "Syne", sans-serif;
+  --font-arial: Arial, sans-serif;
+
+  /* SCREENS */
+  --breakpoint-sm: 576px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+}
+
+body {
+  background: var(--background);
+  font-family: var(--font-sans);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+@layer utilities {
+  @keyframes marquee {
+    0% {
+      transform: translateX(100%);
+    }
+
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+
+  .animate-marquee {
+    display: inline-flex;
+    animation: marquee 10s linear infinite;
+  }
+}
+
+
+.animationMove {
+  animation: moveIn 0.5s ease-in-out;
+}
+
+@keyframes moveOut {
+  from {
+    translate: 0px 0px;
+  }
+
+  to {
+    translate: 0px -1000px;
+  }
+
+}
+
+.animationMoveOut {
+  animation: moveOut 0.5s ease-in;
+}
+
+
+.swiper {
+  width: 100%;
+  /* height: 100%; */
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #fff;
+}
+
+
+.mySwiper {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 20px !important;
+}
+
+.iiz div {
+  height: 500px !important;
+  object-fit: contain !important;
+}
+
+div .iiz__img {
+  height: 450px !important;
+  object-fit: contain !important;
+}
+
+.iiz__hint {
+  position: absolute !important;
+  bottom: 80px !important;
+  right: 0 !important;
+  color: white !important;
+  background-color: whitesmoke !important;
+  font-size: 12px !important;
+  text-align: center !important;
+  padding: 10px !important;
+}
+/*  */
