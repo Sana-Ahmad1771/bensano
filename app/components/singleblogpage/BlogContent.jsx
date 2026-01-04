@@ -1,7 +1,7 @@
 "use client";
 import React, { useEffect, useState } from "react";
 import Image from "next/image";
-import ProfilePhoto from "@/public/images/profileComments.png";
+import ProfilePhoto from "@/public/images/profileComments.jpg";
 import PostComment from "./PostComment";
 import RelatedBlogs from "./RelatedBlogs";
 import { CiSearch } from "react-icons/ci";
